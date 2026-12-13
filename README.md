@@ -19,6 +19,9 @@ and exhaustive proof, an LLM-drawn layout gated by DRC/LVS/routability, then
 characterization and comparison against the PDK cells they replace. The model
 draws, the tools decide.
 
+You can find our pre-print of "The Model Draws, the Tools Decide: A Fully Open-Source,
+AI-Driven Extension of the 130nm IHP SG13G2 PDK" in [arXiv](https://arxiv.org/abs/2612.07261).
+
 The tools live in the [`aion_flow`](aion_flow/) submodule (aion_opt,
 aion_char, aion_minimizer, aion_layout_claude). This repository is the driver:
 it knows nothing about any one design, and every design is a directory under
